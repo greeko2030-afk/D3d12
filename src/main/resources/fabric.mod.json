@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "supersonic_d3d12",
+  "version": "1.0.0",
+  "name": "Supersonic D3D12",
+  "description": "OpenGL to D3D12 shim for mods translated by the Supersonic Client launcher.",
+  "authors": ["Supersonic Client"],
+  "license": "MIT",
+  "environment": "client",
+  "depends": {
+    "minecraft": ">=1.21",
+    "java": ">=21"
+  }
+}
