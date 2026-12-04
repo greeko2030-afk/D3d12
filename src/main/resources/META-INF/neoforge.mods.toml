@@ -1,0 +1,9 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "supersonic_d3d12"
+version = "1.0.0"
+displayName = "Supersonic D3D12"
+description = "OpenGL to D3D12 shim for mods translated by the Supersonic Client launcher."
